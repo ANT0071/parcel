@@ -32,7 +32,7 @@
     "@parcel/packager-raw": "2.15.4",
     "@parcel/packager-svg": "2.15.4",
     "@parcel/packager-wasm": "2.15.4",
-    "@parcel/reporter-dev-server": "2.15.4",
+    "@parcel/reporter-dev-server": "2.16.4",
     "@parcel/resolver-default": "2.15.4",
     "@parcel/runtime-browser-hmr": "2.15.4",
     "@parcel/runtime-js": "2.15.4",
